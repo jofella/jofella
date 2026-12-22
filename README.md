@@ -51,10 +51,10 @@ Always happy for any feedback! In case you wanna reach out hit me up on Linked i
     </td>
     <td width="500" valign="top">
       <br>
-      <h3>🛡️ Life Insurance Premium</h3>
-      <p>Reserve simulation using mortality tables.</p>
+      <h3>🎓 Master Projects @CAU Kiel</h3>
+      <p>Selected academic projects from my M.Sc. in Quantitative Finance.</p>
       <p><code>MATLAB</code></p>
-      <a href="https://github.com/jofella/LifeInsurancePremium"><img src="https://img.shields.io/badge/Code-30363D?style=for-the-badge" alt="Code" /></a>
+      <a href="https://github.com/jofella/MasterCAUPublic"><img src="https://img.shields.io/badge/Code-30363D?style=for-the-badge" alt="Code" /></a>
       <br><br>
     </td>
   </tr>
