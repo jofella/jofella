@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=160&section=header&text=Josef%20Fella&fontSize=44&fontColor=ffffff&fontAlignY=40&animation=fadeIn" alt="Josef Fella" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=160&section=header&text=Josef%20Fella&fontSize=44&fontColor=ffffff&fontAlignY=40&animation=fadeIn" alt="" />
 </p>
 
 ## Hello world, its Josef. Nice to meet you!
