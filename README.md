@@ -16,7 +16,6 @@ My github contains all the projects I worked on at uni, on my internships or els
 - 📊 **[Risk Management Dashboard](https://github.com/jofella/RiskManagementDashboard)** ([live demo](https://riskmanagementdashboard-ahcrwbuaieyzxu4hvzryih.streamlit.app)): Value at Risk, Expected Shortfall and backtesting
 - 🔍 **[One Question, One Model](https://github.com/jofella/one-question-one-model)**: mini series on econometrics with real-world data
 
-## 💻 Tech Stack
 
 ## 💻 Tech Stack
 
