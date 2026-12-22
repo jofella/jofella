@@ -53,8 +53,5 @@ My github contains all the projects I worked on at uni, on my internships or els
 
 ![Contribution activity](https://www.gitskins.com/api/section/heatmap?username=jofella&theme=github-dark&mode=dark)
 
-## 🌐 Connect
 
 Always happy for any feedback! In case you wanna reach out hit me up on Linked in.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/josef-fella)
