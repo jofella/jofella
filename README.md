@@ -12,8 +12,6 @@ My github contains all the projects I worked on at uni, on my internships or els
 
 ## 🚀 Projects
 
-## 🚀 Projects
-
 <table>
   <tr>
     <td width="50%" valign="top">
