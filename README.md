@@ -12,9 +12,28 @@ My github contains all the projects I worked on at uni, on my internships or els
 
 ## 🚀 Projects
 
-- 🧮 **[Option Pricing Dashboard](https://github.com/jofella/OptionPricingDashboard)** ([live demo](https://optionpricinglearningdashboard.streamlit.app/)): binomial trees, Monte Carlo, FFT and finite differences
-- 📊 **[Risk Management Dashboard](https://github.com/jofella/RiskManagementDashboard)** ([live demo](https://riskmanagementdashboard-ahcrwbuaieyzxu4hvzryih.streamlit.app)): Value at Risk, Expected Shortfall and backtesting
-- 🔍 **[One Question, One Model](https://github.com/jofella/one-question-one-model)**: mini series on econometrics with real-world data
+## 🚀 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jofella/OptionPricingDashboard">Option Pricing Dashboard</a></h3>
+      <p>Binomial trees, Monte Carlo, FFT and finite differences</p>
+      <a href="https://optionpricinglearningdashboard.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-1F6FEB?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jofella/RiskManagementDashboard">Risk Management Dashboard</a></h3>
+      <p>Value at Risk, Expected Shortfall and backtesting</p>
+      <a href="https://riskmanagementdashboard-ahcrwbuaieyzxu4hvzryih.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-1F6FEB?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/jofella/one-question-one-model">One Question, One Model</a></h3>
+      <p>Mini series on econometrics with real-world data</p>
+    </td>
+  </tr>
+</table>
 
 
 ## 💻 Tech Stack
