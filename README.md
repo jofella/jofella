@@ -39,5 +39,3 @@ My github contains all the projects I worked on at uni, on my internships or els
 Always happy for any feedback! In case you wanna reach out hit me up on Linked in.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/josef-fella)
-
-<p align="center"><sub>Based on a <a href="https://www.gitskins.com/readme-generator?template=community-light-one-vkwm">GitSkins template</a> by <a href="https://www.gitskins.com/creators/aastha-yadav2">@aastha-yadav2</a></sub></p>
