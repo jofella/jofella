@@ -10,6 +10,8 @@ My github contains all the projects I worked on at uni, on my internships or els
 - Currently M.Sc. Quantiative Finance @CAU Kiel
 - B.Sc. International Finance @HfWU Nürtingen-Geislingen
 
+Always happy for any feedback! In case you wanna reach out hit me up on Linked in.
+
 ## 🚀 Projects
 
 <table>
@@ -52,6 +54,3 @@ My github contains all the projects I worked on at uni, on my internships or els
 ## 📈 Activity
 
 ![Contribution activity](https://www.gitskins.com/api/section/heatmap?username=jofella&theme=github-dark&mode=dark)
-
-
-Always happy for any feedback! In case you wanna reach out hit me up on Linked in.
