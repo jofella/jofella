@@ -14,7 +14,7 @@ Always happy for any feedback! In case you wanna reach out hit me up on Linked i
 
 <br>
 
-## 🚀 Projects
+## 🚀 Featured Repos
 
 <table>
   <tr>
