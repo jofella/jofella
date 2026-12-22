@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=200&section=header&text=Josef%20Fella&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Quantitative%20Finance&descSize=18&descAlignY=56&animation=fadeIn" alt="Josef Fella, Quantitative Finance" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Option+Pricing;Risk+Management;Econometrics&center=true&width=500&height=45&color=58A6FF" alt="Option Pricing, Risk Management, Econometrics" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=160&section=header&text=Josef%20Fella&fontSize=44&fontColor=ffffff&fontAlignY=40&animation=fadeIn" alt="Josef Fella" />
 </p>
 
 ## Hello world, its Josef. Nice to meet you!
