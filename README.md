@@ -80,10 +80,6 @@ Always happy for any feedback! In case you wanna reach out hit me up on Linked i
 
 <br>
 
-<p align="center"><b>📈 Quantitative Finance &nbsp;·&nbsp; 📊 Data Analysis &nbsp;·&nbsp; 🎲 Simulation</b></p>
-
-<br>
-
 ## 📈 Activity
 
 <br>
